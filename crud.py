@@ -109,7 +109,7 @@ def listar_pessoas():
             print("\nNenhuma pessoa foi cadastrada.")
             return True
 
-        print("\n---- LISTA DE PESSOAS ----")
+        print("\n--- LISTA DE PESSOAS ---")
         _exibir_pessoas(pessoas)
         return True
     except sqlite3.Error as erro:
