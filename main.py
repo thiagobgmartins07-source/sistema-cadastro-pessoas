@@ -1,12 +1,11 @@
+
 from crud import (
     criar_banco,
     cadastrar_pessoa,
     listar_pessoas,
     atualizar_pessoa,
     excluir_pessoa,
-    buscar_pessoa_por_nome,
-)
-
+    buscar_pessoa_por_nome,)
 
 def exibir_menu():
     print("\n" + "=" * 34)
