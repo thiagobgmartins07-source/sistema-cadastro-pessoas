@@ -1,0 +1,10 @@
+# Banco de dados local
+cadastro.db
+
+# Arquivos e pastas do Python
+__pycache__/
+*.py[cod]
+
+# Ambientes virtuais
+.venv/
+venv/
