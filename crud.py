@@ -47,7 +47,7 @@ def _buscar_pessoas_por_nome(nome):
 
 def _exibir_pessoas(pessoas):
     """Mostra uma lista de pessoas em formato de tabela simples."""
-    print("\n---- PESSOAS ENCONTRADAS ----")
+    print("\n----- PESSOAS ENCONTRADAS -----")
     print(f"{'CÓDIGO':<8} {'NOME':<28} {'ALTURA':>8}")
     print("-" * 47)
 
