@@ -2,6 +2,12 @@
 
 Projeto de terminal desenvolvido em **Python** e **SQLite** para praticar operações de cadastro e gerenciamento de dados.
 
+## 🖥️ Demonstração visual
+
+A imagem abaixo é uma **representação ilustrativa** da interface de terminal e das funcionalidades do projeto; não é uma captura real de uma execução.
+
+![Demonstração ilustrativa](assets/demo-cadastro-pessoas.svg)
+
 ## Funcionalidades
 
 - Cadastrar pessoas com nome e altura.
