@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="660" viewBox="0 0 1200 660">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111827"/><stop offset="1" stop-color="#172554"/></linearGradient></defs>
+<rect width="1200" height="660" rx="24" fill="url(#bg)"/>
+<rect x="28" y="28" width="1144" height="604" rx="16" fill="#0b1220" stroke="#334155" stroke-width="2"/>
+<path d="M44 28h1112a16 16 0 0 1 16 16v48H28V44a16 16 0 0 1 16-16z" fill="#1e293b"/>
+<circle cx="58" cy="60" r="7" fill="#fb7185"/><circle cx="82" cy="60" r="7" fill="#fbbf24"/><circle cx="106" cy="60" r="7" fill="#4ade80"/>
+<text x="600" y="66" text-anchor="middle" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="18">SISTEMA DE CADASTRO DE PESSOAS</text>
+<text x="58" y="154" fill="#8b9bb4" font-family="Consolas, 'Courier New', monospace" font-size="17">$ python main.py</text>
+<text x="58" y="181" fill="#dce5f2" font-family="Consolas, 'Courier New', monospace" font-size="17"></text>
+<text x="58" y="208" fill="#dce5f2" font-family="Consolas, 'Courier New', monospace" font-size="17">1  Cadastrar pessoa</text>
+<text x="58" y="235" fill="#dce5f2" font-family="Consolas, 'Courier New', monospace" font-size="17">2  Listar pessoas</text>
+<text x="58" y="262" fill="#dce5f2" font-family="Consolas, 'Courier New', monospace" font-size="17">3  Buscar pessoa</text>
+<text x="58" y="289" fill="#dce5f2" font-family="Consolas, 'Courier New', monospace" font-size="17">4  Atualizar pessoa</text>
+<text x="58" y="316" fill="#dce5f2" font-family="Consolas, 'Courier New', monospace" font-size="17">5  Excluir pessoa</text>
+<text x="58" y="343" fill="#dce5f2" font-family="Consolas, 'Courier New', monospace" font-size="17">0  Sair</text>
+<text x="58" y="370" fill="#dce5f2" font-family="Consolas, 'Courier New', monospace" font-size="17"></text>
+<text x="58" y="397" fill="#7dd3fc" font-family="Consolas, 'Courier New', monospace" font-size="17">Escolha uma opção: 1</text>
+<text x="58" y="424" fill="#dce5f2" font-family="Consolas, 'Courier New', monospace" font-size="17">Nome: Ana Souza</text>
+<text x="58" y="451" fill="#dce5f2" font-family="Consolas, 'Courier New', monospace" font-size="17">Altura (m): 1.65</text>
+<text x="58" y="478" fill="#dce5f2" font-family="Consolas, 'Courier New', monospace" font-size="17"></text>
+<text x="58" y="505" fill="#86efac" font-family="Consolas, 'Courier New', monospace" font-size="17">Cadastro realizado com sucesso!</text>
+<text x="58" y="532" fill="#8b9bb4" font-family="Consolas, 'Courier New', monospace" font-size="17">Banco SQLite atualizado.</text>
+<text x="600" y="610" text-anchor="middle" fill="#64748b" font-family="Arial, sans-serif" font-size="14">DEMONSTRAÇÃO ILUSTRATIVA • NÃO É UMA CAPTURA REAL DO PROGRAMA</text>
+</svg>
